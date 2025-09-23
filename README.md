@@ -191,4 +191,12 @@ The upstream **llama.cpp** project is licensed separately; refer to its reposito
 
 ---
 
-Created and maintained with 💙 by **Sandra Weidmann**
+## 📄 Legal / Disclaimer
+
+* **This project is an independent community initiative.**
+* It is **not affiliated with, endorsed by, or officially associated** with the original [`llama.cpp`](https://github.com/ggml-org/llama.cpp) project or its maintainers.
+
+* All references to `llama.cpp` are purely descriptive and for compatibility purposes only.
+* This repository aims to simplify usage for local developers, while respecting the original work and licensing.
+
+Created and maintained with 💙 by **py-sandy**
