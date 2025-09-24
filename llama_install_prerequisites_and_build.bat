@@ -194,3 +194,4 @@ echo.
 echo [ERROR] Error at build or dependencies. See log: "%LOGFILE%"
 pause
 exit /b 1
+
